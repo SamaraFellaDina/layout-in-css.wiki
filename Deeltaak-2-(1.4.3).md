@@ -55,3 +55,47 @@ Hier kan je de code vinden van de eerste layout. Nadat ik deze heb ontworpen sam
 
 
 # Aanpak
+Voor mijn proces heb ik dus eerst proberen te schetsen, maar door het uiteindelijk eerst te bekijken met een tweedejaars en het zelf uit te typen, begreep ik de opdracht beter. Waarna ik uiteindelijk de schetsen kon uitpluizen en kon inzien in wat voor grid de elementen bestaan. Deze heb ik uiteindelijk uitgetekend en heb ik alle basic-layouts afgerond. Ook heb ik een aantal advanced-layouts uitgeprobeerd. De eerste drie zijn mij uiteindelijk helemaal gelukt, de rest al snel aardig lastig. 
+
+## Hoe heb je deze code allemaal kunnen maken?
+Doordat ik ging meekijken met tweedejaars, kreeg ik de eerste lay-out voor elkaar. Waarna ik dus eigenlijk een soort "skelet" had voor de volgende vormgeving. Ik kon deze code gebruiken als basis. 
+
+<details>
+<summary>Code van Layout-1</summary>
+
+  ```html
+    body {
+            display: grid;
+            grid-gap: .5rem;
+          grid-template-columns: 1fr 1fr 5fr 1fr;
+          grid-template-rows: 1fr 5fr 1fr;
+          grid-template-areas: 
+          "top top top top"
+          "left left right right"
+          "bottom bottom bottom bottom";
+          }
+    
+          header{
+            grid-area: top;
+          }
+    
+          main {
+            grid-area: right;
+    
+          }
+    
+          nav {
+            grid-area: left;
+    
+          }
+    
+          footer{
+            grid-area: bottom;
+    
+          }
+ ```
+
+</details>
+
+Hier kan je de code zien, dit is eigenlijk de basis die ik heb gebruikt voor de volgende layouts. Zo heb ik gemakkelijk uiteindelijk de rest kunnen maken.
+
