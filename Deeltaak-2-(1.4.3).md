@@ -12,8 +12,6 @@ Ik kwam er niet meteen uit met de schetsen, dus heb ik met wat hulp de eerste pa
 
 Hier kan je het ontwerp zien van de eerste layout. Ik heb deze met behulp van 2e jaars leerlingen op kunnen zetten, waarna ik het schema begon te snappen
 
-## de ontwerpen
-Hier kan je alle layouts vinden die ik heb ontwerpen voor de opdracht https://samarafelladina.github.io/layout-in-css/src/
 
 <details>
 <summary>Code van Layout-1</summary>
@@ -56,6 +54,9 @@ Hier kan je de code vinden van de eerste layout. Nadat ik deze heb ontworpen sam
 
 <img src="https://i.imgur.com/VSh4z10.png" alt="laout-1" width="400px">
 
+
+## de ontwerpen
+Hier kan je alle layouts vinden die ik heb ontwerpen voor de opdracht https://samarafelladina.github.io/layout-in-css/src/
 
 # Aanpak
 Voor mijn proces heb ik dus eerst proberen te schetsen, maar door het uiteindelijk eerst te bekijken met een tweedejaars en het zelf uit te typen, begreep ik de opdracht beter. Waarna ik uiteindelijk de schetsen kon uitpluizen en kon inzien in wat voor grid de elementen bestaan. Deze heb ik uiteindelijk uitgetekend en heb ik alle basic-layouts afgerond. Ook heb ik een aantal advanced-layouts uitgeprobeerd. De eerste drie zijn mij uiteindelijk helemaal gelukt, de rest al snel aardig lastig. 
