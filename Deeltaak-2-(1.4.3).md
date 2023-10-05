@@ -12,6 +12,9 @@ Ik kwam er niet meteen uit met de schetsen, dus heb ik met wat hulp de eerste pa
 
 Hier kan je het ontwerp zien van de eerste layout. Ik heb deze met behulp van 2e jaars leerlingen op kunnen zetten, waarna ik het schema begon te snappen
 
+## de ontwerpen
+Hier kan je alle layouts vinden die ik heb ontwerpen voor de opdracht https://samarafelladina.github.io/layout-in-css/src/
+
 <details>
 <summary>Code van Layout-1</summary>
 
